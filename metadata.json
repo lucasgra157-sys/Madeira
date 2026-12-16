@@ -1,0 +1,6 @@
+{
+  "name": "Torno Mágico Kids",
+  "description": "Estúdio infantil de animação de torno de madeira com novos modelos, texturas, exportação de vídeo MP4 e ferramenta pronta para SEO do YouTube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
